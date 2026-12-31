@@ -8,7 +8,7 @@ ModuleManager patch for Kerbal Space Program 1.12.5 that adds `ModuleWaterfallFX
 - ModuleManager
 - Mk3Expansion
 - Waterfall
-- BetterRCS (`z_BetterRCS`, optional)
+- BetterRCS `z_BetterRCS`, optional
 
 ## Installation
 
